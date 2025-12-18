@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div id="error" class="error hidden">
+    <h2>Not Found</h2>
+    <p>The location you entered does not exist.</p>
+  </div>
+  <section id="app" class="app hidden">
+    <img id="bg-image" class="bg-image" />
+
+    <div class="overlay">
+      <div class="left">
+        <div class="mobile-header">
+          <img src="/Icons/logo.svg" class="logo" />
+          <div class="search-box">
+            <input id="searchInputMobile" placeholder="Search Location..." />
+            <img src="/Icons/fa_search.svg" class="search-icon"/>
+          </div>
+        </div>
+
+        <img src="/Icons/logo.svg" class="logo desktop-only" />
+
+        <div class="weather-main">
+          <h1 id="temp"></h1>
+          <div>
+            <h2 id="city"></h2>
+            <p id="date"></p>
+          </div>
+          <img src="/Icons/Cloudy.svg" class="weather-icon" />
+        </div>
+      </div>
+      <div class="right">
+        <div class="search-box desktop-only">
+          <input id="searchInput" placeholder="Search Location..." />
+          <img src="/Icons/fa_search.svg" />
+        </div>
+
+        <h3>Weather Details...</h3>
+        <h4 id="conditionText"></h4>
+
+        <ul id="detailsList"></ul>
+      </div>
+    </div>
+  </section>
+<section id="skeleton" class="skeleton">
+  <img class="bg-image">
+  <div class="overlay">
+    <div class="left">
+      <div class="mobile-header">
+        <div class="skeleton"></div>
+        <div class="skeleton"></div>
+      </div>
+      <div class="skeleton"></div>
+      <div class="weather-main">
+        <div class="skeleton"></div>
+
+        <div>
+          <div class="skeleton"></div>
+          <div class="skeleton"></div>
+        </div>
+
+        <div class="skeleton"></div>
+      </div>
+    </div>
+    <div class="right">
+
+      <div class="skeleton"></div>
+
+      <div class="skeleton"></div>
+      <div class="skeleton"></div>
+
+      <ul>
+        <li class="skeleton"></li>
+        <li class="skeleton"></li>
+        <li class="skeleton"></li>
+        <li class="skeleton"></li>
+        <li class="skeleton"></li>
+      </ul>
+
+    </div>
+  </div>
+</section>
+
+
+  <script src="index.js"></script>
+</body>
+</html>

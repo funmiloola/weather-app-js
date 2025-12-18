@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+body, html {
+  height: 100%;
+}
+
+.hidden {
+  display: none;
+}
+
+.bg-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.error {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#error.hidden {
+  display: none ;
+}
+.app {
+  position: relative;
+  height: 100%;
+  color: white;
+}
+
+.overlay {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  justify-items: space-between;
+  height: 100%;
+}
+
+.left {
+  width: 70%;
+display: flex;
+  flex-direction: column;
+  padding-left: 60px;
+  justify-content: space-between;
+  height: 100%;
+  padding-top: 20px;
+}
+@media (max-width: 1024px){
+  .left{
+    padding-left:20px;
+    padding-right:20px;
+  }
+}
+.right {
+  width: 30%;
+  padding: 25px;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.1);
+}
+
+.logo {
+  width: 100px;
+}
+@media (max-width: 1024px){
+.logo{
+  width:50px;
+}
+}
+.weather-main {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 20px;
+
+}
+@media (max-width: 1024px) {
+  .weather-main{
+    gap:5px;
+    padding-top: 10px;
+    justify-content: center;
+    padding-bottom: 60px;
+  }
+}
+.weather-main h1 {
+  font-size: 115px;
+  font-weight: 400;
+}
+@media (max-width: 1024px) {
+  .weather-main h1 {
+    font-size: 50px;
+  }
+}
+.weather-icon {
+  width: 60px;
+}
+@media (max-width: 1024px) {
+  .weather-icon{
+    width:25px;
+  }
+}
+.search-box {
+  display: flex;
+  gap: 10px;
+  border-bottom: 1px solid white;
+  padding-bottom: 4px;
+}
+
+.search-box input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  width: 100%;
+}
+.search-box input::placeholder{
+  color:white;
+  font-size:16px;
+}
+ h3, h4{
+  font-weight: 400;
+}
+h3{
+  padding-top:2rem;
+}
+@media (max-width: 1024px){
+  h3{
+    padding-top: 4px;
+    text-align: center;
+  }
+}
+h4{
+  padding-top: 1rem;
+  font-size: 14px;
+}
+@media (max-width: 1024px){
+  h4{
+    text-align: center;
+  }
+}
+ul {
+  list-style: none;
+  padding-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap:1rem;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 20px;
+}
+@media (max-width: 1024px){
+  li{
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+li div {
+  display: flex;
+  gap:4px;
+  align-items: center;
+}
+.mobile-header {
+  display: none;
+}
+
+.desktop-only {
+  display: flex;
+  padding-bottom: 0.5rem;
+}
+.search-icon{
+  width:20px;
+}
+@media (max-width: 1024px) {
+  .overlay {
+    flex-direction: column;
+  }
+
+  .left, .right {
+    width: 100%;
+  }
+
+  .mobile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .desktop-only {
+    display: none;
+  }
+
+  .weather-main {
+    padding-top: 120px;
+  }
+}
+.skeleton {
+  background-color: rgba(255, 255, 255, 0.25);
+  border-radius: 6px;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.4; }
+  50% { opacity: 1; }
+  100% { opacity: 0.4; }
+}
+.skeleton .bg-image{
+  background-color: rgb(156, 155, 155);
+}
+.skeleton .mobile-header {
+  display: none;
+}
